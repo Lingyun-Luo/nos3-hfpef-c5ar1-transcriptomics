@@ -38,8 +38,8 @@ attributed only to genes with Benjamini–Hochberg adjusted P < 0.05. Both value
 |---|---|
 | Raw sequencing reads (bulk RNA-seq) | GSA **CRA054727** / BioProject PRJCA080571 — https://ngdc.cncb.ac.cn/gsa/browse/CRA054727 |
 | Raw sequencing reads (single-cell RNA-seq) | GSA **CRA054639** / BioProject PRJCA080533 — https://ngdc.cncb.ac.cn/gsa/browse/CRA054639 |
-| Processed count matrices, sample metadata and result tables (S4–S10) | Zenodo, DOI **10.5281/zenodo.XXXXXXX** — https://doi.org/10.5281/zenodo.XXXXXXX |
-| Analysis code (this repository) | GitHub: https://github.com/XXXX/XXXX ; archived at Zenodo, DOI **10.5281/zenodo.YYYYYYY** |
+| Processed count matrices, sample metadata and result tables (S4–S10) | Zenodo, DOI **10.5281/zenodo.25236597** — https://doi.org/10.5281/zenodo.25236597 |
+| Analysis code (this repository) | GitHub: https://github.com/Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics ; archived at Zenodo, DOI **10.5281/zenodo.25236777** |
 | Public validation datasets | GEO GSE295382, GSE305470, GSE284354 |
 
 ## Running the code

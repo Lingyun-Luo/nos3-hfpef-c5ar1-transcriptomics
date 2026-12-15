@@ -95,5 +95,5 @@ HFpEF cells.
 ## 3. Data availability
 
 * Raw reads: GSA CRA054727 (bulk) and CRA054639 (scRNA-seq).
-* Processed count matrices, sample metadata and result tables: Zenodo, DOI 10.5281/zenodo.XXXXXXX.
-* Analysis code: GitHub (link) and Zenodo, DOI 10.5281/zenodo.YYYYYYY.
+* Processed count matrices, sample metadata and result tables: Zenodo, DOI 10.5281/zenodo.25236597.
+* Analysis code: GitHub (https://github.com/Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics) and Zenodo, DOI 10.5281/zenodo.25236777.
