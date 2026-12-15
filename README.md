@@ -74,7 +74,9 @@ mh.all.v2026.1.Mm.entrez.gmt        # MSigDB mouse Hallmark gene sets
 ```
 
 The three single-cell matrix folders are obtained by extracting the three
-`scRNAseq_counts_*_10X_matrix.tar.gz` archives from the Zenodo record.
+`scRNAseq_counts_*_10X_matrix.tar.gz` archives from the Zenodo record (stored there as
+`.part01`, `.part02`, ... slices; concatenate the parts of an archive with `cat` before
+`tar -xzf`, as described in the record README).
 Sections 1–5 are independent; run only the section(s) you need (run Section 0 first when
 running a single section). Section 2 Part 0 rebuilds the Seurat objects from the three
 matrices; the later parts of Section 2 load the annotated objects
