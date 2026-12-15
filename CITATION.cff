@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript and this repository."
+title: "Transcriptomic analysis code for: Monocyte/macrophage C5a-C5aR1 signaling promotes cardiomyocyte senescence in experimental HFpEF via cGAS-STING activation"
+type: software
+license: MIT
+authors:
+  - family-names: Luo
+    given-names: Lingyun
+    affiliation: "Department of Cardiology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: Wang
+    given-names: Lingyun
+    affiliation: "Department of Cardiology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: Yang
+    given-names: Tianshu
+    affiliation: "Department of Cardiology, the First Affiliated Hospital of University of Science and Technology of China, Hefei, China"
+  - family-names: Zuo
+    given-names: Yuyue
+    affiliation: "Department of Dermatology, Traditional Chinese and Western Medicine Hospital of Wuhan, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: Zhang
+    given-names: Yueqi
+    affiliation: "Department of Cardiology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: Wang
+    given-names: Mengwen
+    affiliation: "Department of Cardiology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: Du
+    given-names: Huiyu
+    affiliation: "Department of Hypertension, Henan Provincial People's Hospital, Zhengzhou University People's Hospital, Zhengzhou, China"
+  - family-names: Zhang
+    given-names: Chen
+    affiliation: "Department of Hypertension, Henan Provincial People's Hospital, Zhengzhou University People's Hospital, Zhengzhou, China"
+  - family-names: Han
+    given-names: Dongjian
+    affiliation: "Department of Hypertension, Henan Provincial People's Hospital, Zhengzhou University People's Hospital, Zhengzhou, China"
+  - family-names: Wang
+    given-names: Honghui
+    affiliation: "State Key Laboratory of Chemo and Biosensing, College of Chemistry and Chemical Engineering, College of Biology, Hunan University, Changsha, China"
+  - family-names: Madhusudhan
+    given-names: Thati
+    affiliation: "Center for Thrombosis and Hemostasis, University Medical Center Mainz, Mainz, Germany"
+  - family-names: Zeng
+    given-names: Hesong
+    affiliation: "Department of Cardiology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: Dai
+    given-names: Lei
+    affiliation: "Department of Cardiology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: Wang
+    given-names: Hongjie
+    affiliation: "Department of Cardiology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China"
+repository-code: "https://github.com/XXXX/XXXX"
+keywords:
+  - HFpEF
+  - C5aR1
+  - cGAS-STING
+  - cardiomyocyte senescence
+  - transcriptomics
+  - single-cell RNA-seq

@@ -1,0 +1,12 @@
+# local data and results
+data/
+results/
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.h5ad
+*.rds.tmp
+# secrets
+.secrets/
+*.token
