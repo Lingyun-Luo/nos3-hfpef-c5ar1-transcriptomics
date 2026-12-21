@@ -1,6 +1,6 @@
 # Sample metadata (in-house bulk RNA-seq and single-cell RNA-seq)
 
-These two tables identify every sequencing library generated in this study, its group,
+These two tables identify every sequencing library used in this study, its group,
 and where its files can be found. They accompany the count matrices deposited on
 Zenodo and the raw reads deposited in the Genome Sequence Archive (GSA).
 
@@ -8,7 +8,7 @@ Zenodo and the raw reads deposited in the Genome Sequence Archive (GSA).
 
 | File | Rows | Content |
 |---|---|---|
-| `sample_metadata_bulk_RNAseq.csv` | 8 | Bulk cardiac RNA-seq libraries (4 control, 4 HFpEF) |
+| `sample_metadata_bulk_RNAseq.csv` | 6 | Bulk cardiac RNA-seq libraries (3 control, 3 HFpEF) |
 | `sample_metadata_scRNAseq.csv` | 3 | Single-cell RNA-seq libraries of cardiac CD45+ immune cells (1 control, 2 HFpEF) |
 
 ## 1. Bulk RNA-seq — `sample_metadata_bulk_RNAseq.csv`
@@ -21,32 +21,28 @@ Each library appears under three names, depending on the file in which it is enc
 |---|---|---|
 | `NOS3_C1` | `con1_R1.fq.gz` / `con1_R2.fq.gz` | `L_con1` |
 | `NOS3_C2` | `con2` | `L_con2` |
-| `NOS3_C3` | `con3` | `L_con3` |
 | `NOS3_C4` | `con4` | `L_con4` |
 | `NOS3_HF1` | `HF1` | `L_zaomo1` |
-| `NOS3_HF2` | `HF2` | `L_zaomo2` |
 | `NOS3_HF3` | `HF3` | `L_zaomo3` |
 | `NOS3_HF4` | `HF4` | `L_zaomo4` |
 
 The correspondence `fastq_prefix -> BioSample name -> count-matrix column` was verified
-from the sequencing statistics: for each of the eight libraries the total number of
+from the sequencing statistics: for each of the six libraries the total number of
 2 x 150 bp reads reported in the delivery QC table equals twice the number of read pairs
-counted in the corresponding FASTQ pair (all eight matched exactly).
+counted in the corresponding FASTQ pair (all six matched exactly).
 
 **Groups.** `group` = `Control` (C57BL/6N wild-type, normal diet, 7 weeks) or `HFpEF`
 (Nos3-KO, high-fat diet D12492, 60% kcal from fat, 7 weeks). All animals were male and
 8 weeks old at the start of the diet. Tissue: left ventricular heart tissue.
 
-**Analysis subset.** Differential expression (Figure 1R, 1S; Supplementary Data Tables
-S4, S5) used six of the eight libraries, three per group: `NOS3_C1`, `NOS3_C2`,
-`NOS3_C4` versus `NOS3_HF1`, `NOS3_HF3`, `NOS3_HF4`
-(`used_in_3v3_DEG_analysis = yes`). `NOS3_C3` and `NOS3_HF2`
-(`used_in_3v3_DEG_analysis = no`) were sequenced in the same batch and are released
-with the record but were not included in the 3-versus-3 comparison. All eight libraries
-contribute to the count matrix.
+**Analysis set.** All six libraries are included in the 3-versus-3 differential
+expression analysis (Figure 1R, 1S; Supplementary Data Tables S4, S5): `NOS3_C1`,
+`NOS3_C2`, `NOS3_C4` versus `NOS3_HF1`, `NOS3_HF3`, `NOS3_HF4`
+(`used_in_3v3_DEG_analysis = yes`). These are the same six libraries that are publicly
+available in GSA CRA054727 (L_con1, L_con2, L_con4, L_zaomo1, L_zaomo3, L_zaomo4).
 
-**Count matrix.** `bulk_RNAseq_gene_count_8samples.csv`: raw gene-level read counts,
-57,222 genes (rows, `gene_id` = Ensembl mouse gene ID, GRCm38) x 8 samples (columns).
+**Count matrix.** `bulk_RNAseq_gene_count_6samples.csv`: raw gene-level read counts,
+57,222 genes (rows, `gene_id` = Ensembl mouse gene ID, GRCm38) x 6 samples (columns).
 Gene symbols can be added from `bulk_RNAseq_gene_annotation.tsv`.
 
 ## 2. Single-cell RNA-seq — `sample_metadata_scRNAseq.csv`
@@ -95,5 +91,5 @@ HFpEF cells.
 ## 3. Data availability
 
 * Raw reads: GSA CRA054727 (bulk) and CRA054639 (scRNA-seq).
-* Processed count matrices, sample metadata and result tables: Zenodo, DOI 10.5281/zenodo.25236597.
-* Analysis code: GitHub (https://github.com/Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics) and Zenodo, DOI 10.5281/zenodo.25236777.
+* Processed count matrices, sample metadata and result tables: Zenodo, DOI 10.5281/zenodo.25236596 (all versions).
+* Analysis code: GitHub (https://github.com/Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics) and Zenodo, DOI 10.5281/zenodo.25236776 (all versions).
