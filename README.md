@@ -12,7 +12,7 @@ This repository contains the analysis code, sample metadata and processed result
 |---|---|
 | `code/Supplementary_Code.R` | Single self-contained R script, Sections 0–5 (all transcriptomic analyses) |
 | `code/README_Supplementary_Code.md` | Required inputs, software/package versions, configuration, run order |
-| `metadata/sample_metadata_bulk_RNAseq.csv` | 8 bulk RNA-seq libraries: names, groups, genotype/diet, GSA IDs, read counts |
+| `metadata/sample_metadata_bulk_RNAseq.csv` | 6 bulk RNA-seq libraries (3 control, 3 HFpEF): names, groups, genotype/diet, GSA IDs, read counts |
 | `metadata/sample_metadata_scRNAseq.csv` | 3 single-cell libraries: names, groups, pooling, cell numbers, GSA IDs |
 | `metadata/README_sample_metadata.md` | Naming crosswalk and definitions |
 | `supplementary_tables/S4`–`S10` | Processed result tables underlying Figures 1R, 1S, 2G, 3A and Supplementary Figures 2A, 2B |
@@ -38,8 +38,8 @@ attributed only to genes with Benjamini–Hochberg adjusted P < 0.05. Both value
 |---|---|
 | Raw sequencing reads (bulk RNA-seq) | GSA **CRA054727** / BioProject PRJCA080571 — https://ngdc.cncb.ac.cn/gsa/browse/CRA054727 |
 | Raw sequencing reads (single-cell RNA-seq) | GSA **CRA054639** / BioProject PRJCA080533 — https://ngdc.cncb.ac.cn/gsa/browse/CRA054639 |
-| Processed count matrices, sample metadata and result tables (S4–S10) | Zenodo, DOI **10.5281/zenodo.25236597** — https://doi.org/10.5281/zenodo.25236597 |
-| Analysis code (this repository) | GitHub: https://github.com/Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics ; archived at Zenodo, DOI **10.5281/zenodo.25236777** |
+| Processed count matrices, sample metadata and result tables (S4–S10) | Zenodo, DOI **10.5281/zenodo.25236596** (all versions) — https://doi.org/10.5281/zenodo.25236596 |
+| Analysis code (this repository) | GitHub: https://github.com/Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics ; archived at Zenodo, DOI **10.5281/zenodo.25236776** (all versions) |
 | Public validation datasets | GEO GSE295382, GSE305470, GSE284354 |
 
 ## Running the code
@@ -60,7 +60,7 @@ Expected input layout under `NOS3_DATA_ROOT`:
 
 ```
 bulk_RNAseq/
-  gene_count.csv                    # from Zenodo: bulk_RNAseq_gene_count_8samples.csv
+  gene_count.csv                    # from Zenodo: bulk_RNAseq_gene_count_6samples.csv
   DEG_6samples_HFpEF_vs_CON/        # output folder of Section 1
 total_gene_information.xls          # from Zenodo: bulk_RNAseq_gene_annotation.tsv
 inhouse_scRNAseq/
