@@ -87,8 +87,8 @@ Genome Sequence Archive under accessions CRA054727 (bulk RNA-seq,
 https://ngdc.cncb.ac.cn/gsa/browse/CRA054727) and CRA054639 (single-cell RNA-seq,
 https://ngdc.cncb.ac.cn/gsa/browse/CRA054639). Public datasets: GEO GSE305470,
 GSE284354 and GSE295382. The processed result tables (Supplementary Data Tables S4-S10) are provided as CSV
-files in `../supplementary_tables/` and archived on Zenodo (DOI 10.5281/zenodo.25236597).
-Processed gene-count matrices and sample metadata are archived under the same DOI;
+files in `../supplementary_tables/` and archived on Zenodo (DOI 10.5281/zenodo.25236596,
+all versions). Processed gene-count matrices and sample metadata are archived under the same DOI;
 their layout is described in `../metadata/README_sample_metadata.md`.
 
 ## 4. Software and package versions
