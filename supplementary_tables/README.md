@@ -5,7 +5,7 @@ Processed transcriptomic result tables for:
 **Monocyte/macrophage C5a–C5aR1 signaling promotes cardiomyocyte senescence in experimental HFpEF via cGAS–STING activation**
 Manuscript AD-2026-0940 (Aging and Disease)
 
-These seven tables contain the complete, unedited analysis output underlying Figures 1R, 1S, 2G, 3A and Supplementary Figures 2A and 2B. They are provided as individual UTF-8 CSV files so that every value can be filtered, sorted and re-analysed; the same content is also supplied as a single multi-sheet workbook (`Supplementary_Data_Tables_S4-S10_all_sheets.xlsx`).
+These seven tables contain the complete, unedited analysis output underlying Figures 1R, 1S, 2G, 3A and Supplementary Figures 2A and 2B. They are provided as individual UTF-8 CSV files so that every value can be filtered, sorted and re-analysed; the same content is also supplied as a single multi-sheet workbook (`Supplementary_Data_Tables_S4-S10_all_sheets.xlsx`) in the Zenodo data record (DOI 10.5281/zenodo.25471377).
 
 | File | Content | Used for | Rows (incl. header) |
 |---|---|---|---|
@@ -26,8 +26,9 @@ These seven tables contain the complete, unedited analysis output underlying Fig
 
 ## Related records
 
-* Raw sequencing reads, processed gene-count matrices and sample-level metadata: GSA **CRA054727** (bulk RNA-seq) and **CRA054639** (single-cell RNA-seq), National Genomics Data Center — https://ngdc.cncb.ac.cn/gsa/browse/CRA054727 and https://ngdc.cncb.ac.cn/gsa/browse/CRA054639
-* Analysis code and README: see the code repository cited in the manuscript's Data Availability statement.
+* Raw sequencing reads: GSA **CRA054727** (bulk RNA-seq) and **CRA054639** (single-cell RNA-seq), National Genomics Data Center — https://ngdc.cncb.ac.cn/gsa/browse/CRA054727 and https://ngdc.cncb.ac.cn/gsa/browse/CRA054639
+* Processed gene-count matrices, sample-level metadata and the multi-sheet workbook: Zenodo data record v2.0 (DOI 10.5281/zenodo.25471377; https://doi.org/10.5281/zenodo.25471377)
+* Analysis code and README: GitHub (https://github.com/Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics) and Zenodo (DOI 10.5281/zenodo.25471724; https://doi.org/10.5281/zenodo.25471724)
 
 ## Licence
 
